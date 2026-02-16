@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Employee Manager</h1>
+            <div class="toolbar">
+                <input type="text" id="search-input" placeholder="Search name or role...">
+                <button id="add-btn">Add Employee</button>
+                <button id="export-csv">Export CSV</button>
+            </div>
+        </header>
+        <div class="filter-section">
+    <strong>Filter by Department:</strong>
+    <div id="department-filters">
+        </div>
+</div>
+<div id="pagination-container"></div>
+        <table id="employee-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Department</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+  <div id="employee-modal" class="modal">
+    <div class="modal-content">
+        <h3>Add New Employee</h3>
+        <input type="text" id="new-name" placeholder="Full Name">
+        <input type="email" id="new-email" placeholder="Email Address">
+        <input type="text" id="new-role" placeholder="Role (e.g. Designer)">
+        
+        <select id="new-dept">
+            <option value="Engineering">Engineering</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Sales">Sales</option>
+            <option value="HR">HR</option>
+        </select>
+
+        <div class="modal-actions">
+            <button id="save-employee" class="btn-save">Save Employee</button>
+            <button id="close-modal" class="btn-cancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
